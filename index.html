@@ -1,0 +1,41 @@
+<div class="flex flex-wrap items-center justify-between">
+  <!-- Sección izquierda -->
+  <div class="flex items-center">
+    <div class="mr-4">
+      <div class="text-xs text-gray-500">Periodo Actual</div>
+  <img src="/assets/periodo-actual.png" alt="Periodo Actual" class="w-full h-full object-contain">      
+<div class="text-lg font-bold">
+        texto 1
+      </div>
+    </div>
+
+    <div class="mr-4">
+      <div class="text-xs text-gray-500">Periodo Actual</div>
+  <img src="/assets/periodo-actual.png" alt="Periodo Actual" class="w-full h-full object-contain">      
+<div class="text-lg font-bold">
+        texto 1
+      </div>
+    </div>
+
+    <div>
+      <div class="text-xs text-gray-500">Periodo Actual</div>
+  <img src="/assets/periodo-actual.png" alt="Periodo Actual" class="w-full h-full object-contain">      
+<div class="text-lg font-bold">
+        texto 1
+      </div>
+    </div>
+  </div>
+
+  <!-- Sección derecha (oculta en móviles) -->
+  <div class="hidden md:flex">
+    <div class="flex items-center bg-white rounded-full px-3 py-1 mr-2 shadow-sm">
+      <Icon icon="mdi:calendar-month" class="mr-1" />
+      {{ currentDate }}
+    </div>
+
+    <div class="flex items-center bg-white rounded-full px-3 py-1 shadow-sm">
+      <Icon icon="mdi:account" class="mr-1" />
+      {{ clientName }}
+    </div>
+  </div>
+</div>
